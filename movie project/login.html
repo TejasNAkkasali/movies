@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div id="container">
+    <h1>Login</h1>
+
+    <div class="input-group">
+      <label for="search">Search</label>
+      <input type="search" id="search" placeholder="Search...">
+    </div>
+
+    <div class="input-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Enter your password">
+    </div>
+
+    <!-- Login button with redirect -->
+    <button type="button" onclick="redirectToHome()">Login</button>
+
+    <p>Don't have an account? <a href="#">Sign up</a></p>
+  </div>
+
+  <script>
+    function redirectToHome() {
+      // Redirect to your home page
+      window.location.href = "tej.html"; // replace with the correct file name of your Movie Hub page
+    }
+  </script>
+
+</body>
+</html>
